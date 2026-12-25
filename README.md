@@ -2,7 +2,7 @@
 
 This is a slash bot that fetches the stock rate and tells whether if the stock is up or down
 
-## TESLA
+## Example
 /hemu-stock TSLA
 TSLA is $393.56 (down 0.12% today)
 
